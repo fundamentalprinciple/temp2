@@ -1,0 +1,4 @@
+Headless Playwright + LLM cloud agent (GitHub Actions):
+1. Polled GA6 every 25s using authenticated browser storage state.
+2. Intercepted network JSON/text, probed Chart.js/Plotly/Highcharts/SVG DOM, and swept hover tooltips.
+3. Extracted and schema-validated whole-dollar integers per date code, then pushed an atomic commit.
